@@ -9,6 +9,14 @@
 ![ObsPy](https://img.shields.io/badge/ObsPy-Seismology-orange?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
+## 📑 Table of Contents
+
+- [Background](#-background)
+- [Project Objectives](#-project-objectives)
+- [Dataset](#-dataset)
+- [Data Processing Workflow](#-data-processing-workflow)
+- [Result & Interpretation](#-result--interpretation)
+- [Conclusion](#-conclusion)
 
 ## 📌 Background
 
