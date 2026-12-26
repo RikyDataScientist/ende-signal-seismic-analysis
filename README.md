@@ -88,7 +88,7 @@ This project uses secondary data in the form of seismic waveform recordings from
 ### 4. Trace Inventory
 
 <p style="text-align: justify;">
-The dataset consists of six seismic waveform recordings (*traces*) from two location codes and three measurement channel components.
+The dataset consists of six seismic waveform recordings (traces) from two location codes and three measurement channel components.
 </p>
 
 | No. | Trace ID         | Sampling Rate | Number of Samples |
@@ -372,11 +372,11 @@ Based on the PSD comparison graph, all six traces exhibit relatively similar spe
 </div>
 
 <p style="text-align: justify;">
-Furthermore, based on the power retention and reduction graph, the power retention within the *in-band* frequency range (0.05–0.5 Hz) was found to be approximately 88–94% across all traces. This indicates that most of the signal power within the desired frequency range was preserved after the application of *bandpass filtering*. Meanwhile, power at high frequencies (above 0.5 Hz) was reduced by approximately 13.6–15 dB across all traces. Therefore, *bandpass filtering* was able to preserve most of the power within the desired frequency range while attenuating high-frequency components, indicating that the filtering process operated in accordance with the specified frequency range.
+Furthermore, based on the power retention and reduction graph, the power retention within the in-band frequency range (0.05–0.5 Hz) was found to be approximately 88–94% across all traces. This indicates that most of the signal power within the desired frequency range was preserved after the application of bandpass filtering. Meanwhile, power at high frequencies (above 0.5 Hz) was reduced by approximately 13.6–15 dB across all traces. Therefore, bandpass filtering was able to preserve most of the power within the desired frequency range while attenuating high-frequency components, indicating that the filtering process operated in accordance with the specified frequency range.
 </p>
 
 <p style="text-align: justify;">
-Based on the overall PSD analysis, the dominant frequency across all traces remained approximately 0.1 Hz, both before and after filtering, while the *spectral centroid* exhibited only minor changes. The application of *bandpass filtering* narrowed the *bandwidth* from 0.0790–0.1003 Hz to 0.0434–0.0480 Hz, indicating that the frequency energy distribution became more concentrated. Furthermore, power within the *in-band* frequency range (0.05–0.5 Hz) was successfully preserved at 88.44–93.66%, while power at frequencies above 0.5 Hz was reduced by approximately 13.56–15.00 dB. The *spectral SNR* also increased across all traces, from 5.49–5.84 dB to 6.36–6.84 dB. These results indicate that *bandpass filtering* was able to preserve the dominant frequency characteristics while attenuating frequency components outside the specified range.
+Based on the overall PSD analysis, the dominant frequency across all traces remained approximately 0.1 Hz, both before and after filtering, while the spectral centroid exhibited only minor changes. The application of bandpass filtering narrowed the bandwidth from 0.0790–0.1003 Hz to 0.0434–0.0480 Hz, indicating that the frequency energy distribution became more concentrated. Furthermore, power within the in-band frequency range (0.05–0.5 Hz) was successfully preserved at 88.44–93.66%, while power at frequencies above 0.5 Hz was reduced by approximately 13.56–15.00 dB. The spectral SNR also increased across all traces, from 5.49–5.84 dB to 6.36–6.84 dB. These results indicate that bandpass filtering was able to preserve the dominant frequency characteristics while attenuating frequency components outside the specified range.
 </p>
 
 #### 4.4 Comparison of Time-Domain Waveforms and Signal Correlations Before and After Filtering
@@ -420,11 +420,11 @@ Based on the overall PSD analysis, the dominant frequency across all traces rema
 </table>
 
 <p style="text-align: justify;">
-The graph illustrates the comparison between the signals before and after the application of *bandpass filtering*, as well as the correlation between the two signals. Based on the visualization of trace II.KAPI.00.BH1, the signals before and after filtering exhibit relatively similar oscillation patterns across all six traces. This observation is supported by correlation values ranging from 0.9281 to 0.9567, indicating a strong positive relationship between the two signals and suggesting that the main waveform characteristics were relatively well preserved after filtering.
+The graph illustrates the comparison between the signals before and after the application of bandpass filtering, as well as the correlation between the two signals. Based on the visualization of trace II.KAPI.00.BH1, the signals before and after filtering exhibit relatively similar oscillation patterns across all six traces. This observation is supported by correlation values ranging from 0.9281 to 0.9567, indicating a strong positive relationship between the two signals and suggesting that the main waveform characteristics were relatively well preserved after filtering.
 </p>
 
 <p style="text-align: justify;">
-However, the *pre-P zoom* visualization (0–50 seconds) reveals considerable differences in amplitude and waveform patterns between the signals before and after filtering, particularly toward the end of the observation interval. These differences should be considered carefully, as they may indicate transient effects or *edge effects* caused by the filtering process at the beginning of the recording. Therefore, the pre-P zoom results cannot yet be used as direct evidence that noise has been optimally attenuated.
+However, the pre-P zoom visualization (0–50 seconds) reveals considerable differences in amplitude and waveform patterns between the signals before and after filtering, particularly toward the end of the observation interval. These differences should be considered carefully, as they may indicate transient effects or edge effects caused by the filtering process at the beginning of the recording. Therefore, the pre-P zoom results cannot yet be used as direct evidence that noise has been optimally attenuated.
 </p>
 
 ---
